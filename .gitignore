@@ -1,0 +1,8 @@
+bool_gen
+variant_*.tex
+variant_*.pdf
+variant_*.aux
+variant_*.log
+missfont.log
+*.o
+.DS_Store
